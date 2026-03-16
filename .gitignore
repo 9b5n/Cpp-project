@@ -1,0 +1,16 @@
+# Compiled binaries
+v
+r
+registration
+*.o
+*.out
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+
+# Generated files
+participants.txt
+participants_list.txt
